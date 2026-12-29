@@ -15,6 +15,7 @@ import AfterHours from "./pages/AfterHours";
 import Post from "./components/sections/fun/Post";
 import { DarkModeContext } from "./context/DarkModeContext";
 import Work from "./pages/Work";
+import StarCursor from "./components/shared/star-cursor/StarCursor";
 
 function App() {
   return (
@@ -39,6 +40,7 @@ function AppContent() {
   return (
     <DarkModeContext.Provider value={darkMode}>
       <ScrollToTop />
+      <StarCursor />
       <div className="App">
         <Header />
         <main>
